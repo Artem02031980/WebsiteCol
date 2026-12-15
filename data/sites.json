@@ -10844,6 +10844,458 @@
           "it"
         ]
       }
+    },
+    {
+      "slot": "094",
+      "slug": "audienceful",
+      "name": "Audienceful",
+      "url": "https://www.audienceful.com/",
+      "domain": "audienceful.com",
+      "screenshot": "094.webp",
+      "added": "2026-12-15",
+      "link_state": "alive",
+      "description_user": "Стильный продуктовый сайт агентной платформы для автоматизации email-рассылок.",
+      "description_own": "Лендинг Audienceful — платформы для email-кампаний, маркетинговой автоматизации, рассылок, форм и транзакционных писем. На белом фоне огромное «Agentic Email.», а ниже — веер писем реальных брендов и строка «Ask Audienceful’s agent anything…».",
+      "description_short": "Сайт платформы автоматизации email Audienceful",
+      "categories": [
+        "saas"
+      ],
+      "subcategories": [
+        "productivity"
+      ],
+      "audience": [
+        "marketers",
+        "agencies"
+      ],
+      "site_type": "landing",
+      "styles": [
+        "minimal",
+        "playful"
+      ],
+      "techniques": [
+        "scroll-telling",
+        "micro-interactions"
+      ],
+      "palette": {
+        "mode": "light",
+        "colors": [
+          "#FDFDFC",
+          "#08090F",
+          "#CECDCE",
+          "#B6AEA7",
+          "#6D2724",
+          "#FDF6AB"
+        ]
+      },
+      "tech": [
+        {
+          "name": "Next.js",
+          "evidence": "разметка /_next/image и Next.js-сборка"
+        }
+      ],
+      "observations": [
+        "Первый экран — огромное «Agentic Email.» на белом, набранное угловатым шрифтом с пиксельными срезами.",
+        "Под заголовком — обещание одной платформы для кампаний, автоматизации, рассылок, форм и транзакционных писем и синяя кнопка Try it for free.",
+        "Ниже веером стоят письма-примеры: Fismet, aether, синий бренд с курткой и фиолетовый fuse.",
+        "Поверх писем — строка «Ask Audienceful’s agent anything…» и маленькие панели с кнопками Label, Test и Publish.",
+        "В шапке — Platform, Solutions, Integrations, Resources, Pricing; справа Login и Start free.",
+        "Сайт собран на Next.js; контент и картинки приходят из Spool CMS."
+      ],
+      "notes": "Смотреть огромный заголовок и веер писем, затем — строку агента и панели редактирования.",
+      "facts": {
+        "https": true,
+        "country": null,
+        "author": "Audienceful",
+        "year": null,
+        "mobile": {
+          "viewport_meta": true,
+          "overflow_375": null
+        },
+        "seo": {
+          "title": null,
+          "title_len": null,
+          "description": null,
+          "description_len": null,
+          "og": null,
+          "sitemap": null,
+          "robots": null,
+          "structured_data": null
+        },
+        "links": {
+          "checked": 0,
+          "broken": []
+        },
+        "contacts": null,
+        "legal": null,
+        "analytics": [],
+        "languages": [
+          "en"
+        ]
+      }
+    },
+    {
+      "slot": "095",
+      "slug": "allo",
+      "name": "Allo",
+      "url": "https://allo.joshpuckett.me/",
+      "domain": "allo.joshpuckett.me",
+      "screenshot": "095.png",
+      "added": "2026-12-15",
+      "link_state": "alive",
+      "description_user": "Живой анимированный промосайт бесплатного шрифта, который сразу показывает его возможности.",
+      "description_own": "Промосайт Allo — бесплатного открытого шрифта Джоша Пакетта. Почти весь экран занимает стена приветствий на разных языках: Hello, Hola, Ciao, Hallo, Olá, Hei, Aloha, Salut, Merhaba, Bonjour, Ahoy. Каждое слово набрано своим весом, округлостью и цветом — шрифт сам показывает диапазон настроек.",
+      "description_short": "Живой промосайт бесплатного шрифта Allo",
+      "categories": [
+        "portfolio"
+      ],
+      "subcategories": [
+        "designer"
+      ],
+      "audience": [
+        "designers",
+        "developers"
+      ],
+      "site_type": "promo",
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "techniques": [
+        "type-animation",
+        "micro-interactions"
+      ],
+      "palette": {
+        "mode": "light",
+        "colors": [
+          "#FDFDFD",
+          "#02C5E1",
+          "#FC0344",
+          "#02CCB1",
+          "#048BFC",
+          "#B47F5C"
+        ]
+      },
+      "tech": [
+        {
+          "name": "Vite",
+          "evidence": "собранный модуль /assets/index-F_6HPryM.js и хешированные ассеты"
+        }
+      ],
+      "observations": [
+        "Первый экран — плотная стена разноцветных приветствий: Hello, Hola, Ciao, Hallo, Olá, Hei, Aloha, Salut и десятки других.",
+        "Слова набраны с разной толщиной, округлостью и наклоном; между ними — значки вроде звезды, сердца, стрелки, галочки и клавишных символов.",
+        "Шрифт Allo заявлен как бесплатный и открытый: переменные вес и округлость, оптический размер, настоящие курсивы, иконки и альтернативы.",
+        "Поддерживается 70+ языков; внизу страницы — пояснение, что шрифт тёплый, но не слишком милый и чёткий, но не холодный.",
+        "Шапка минимальная: Allo слева и кнопка Get the font справа.",
+        "Сайт собран на Vite; в разметке — один модульный скрипт и набор хешированных ассетов."
+      ],
+      "notes": "Смотреть стену приветствий на разных языках и сравнивать вес, округлость и цвет букв; затем скачать шрифт.",
+      "facts": {
+        "https": true,
+        "country": null,
+        "author": "Джош Пакетт",
+        "year": null,
+        "mobile": {
+          "viewport_meta": true,
+          "overflow_375": null
+        },
+        "seo": {
+          "title": "Allo, your friendly neighborhood font",
+          "title_len": 37,
+          "description": "Allo is a free, friendly open source font family with full variable weights, roundness axis, optical size, real obliques, icons, contextual and stylistic alternatives, and support for 70+ languages.",
+          "description_len": 198,
+          "og": true,
+          "sitemap": null,
+          "robots": null,
+          "structured_data": null
+        },
+        "links": {
+          "checked": 0,
+          "broken": []
+        },
+        "contacts": null,
+        "legal": null,
+        "analytics": [],
+        "languages": [
+          "en"
+        ]
+      }
+    },
+    {
+      "slot": "096",
+      "slug": "airform-one",
+      "name": "Airform One",
+      "url": "https://airform.space/",
+      "domain": "airform.space",
+      "screenshot": "096.webp",
+      "added": "2026-12-15",
+      "link_state": "alive",
+      "description_user": "Впечатляющий презентабельный сайт производителя климатических систем. Главная фишка — качественные предметные рендеры с анимацией по скроллу.",
+      "description_own": "Сайт Airform One — жидкостного теплового насоса для дома. В центре светлого экрана висит высокий вертикальный прибор, а за ним — огромное полупрозрачное слово Airform. Минимальная шапка, один продукт и рендеры, которые раскрываются по мере прокрутки.",
+      "description_short": "Сайт климатической системы Airform One",
+      "categories": [
+        "shop"
+      ],
+      "subcategories": [
+        "electronics"
+      ],
+      "audience": [
+        "consumers",
+        "architects"
+      ],
+      "site_type": "landing",
+      "styles": [
+        "minimal",
+        "luxury"
+      ],
+      "techniques": [
+        "webgl3d",
+        "scroll-telling",
+        "parallax"
+      ],
+      "palette": {
+        "mode": "light",
+        "colors": [
+          "#F9F9FB",
+          "#CDD6DE",
+          "#ACB8C2",
+          "#7F8C98",
+          "#44586B",
+          "#404348"
+        ]
+      },
+      "tech": [],
+      "observations": [
+        "Первый экран почти пустой: светлый фон, огромное бледное слово Airform и висящий перед ним прибор Airform One.",
+        "В шапке — маленький знак слева, переключатель EN, ссылки Residential и Multihome, кнопки Sign in и Order.",
+        "Прибор показан крупным предметным рендером: виден боковой профиль, вентиляционная решётка и верхняя панель.",
+        "Airform One описывается как жидкостный тепловой насос: тепло переносится водой, между устройствами нет хладагентов.",
+        "На странице говорится о бесшумной работе, архитектурном дизайне и установке за один день.",
+        "Типографика — Oakes Grotesk; сайт строится на одном продукте и последовательных 3D-рендерах по скроллу."
+      ],
+      "notes": "Смотреть, как прибор Airform One висит перед гигантским полупрозрачным словом, и как рендеры меняются при прокрутке.",
+      "facts": {
+        "https": true,
+        "country": null,
+        "author": "Airform",
+        "year": null,
+        "mobile": {
+          "viewport_meta": true,
+          "overflow_375": null
+        },
+        "seo": {
+          "title": "Airform One — The Liquid Cooling Heat Pump",
+          "title_len": 42,
+          "description": "Airform One moves heat with water. No refrigerants between devices. Architectural design, silent operation, installed in an afternoon.",
+          "description_len": 134,
+          "og": true,
+          "sitemap": null,
+          "robots": null,
+          "structured_data": null
+        },
+        "links": {
+          "checked": 0,
+          "broken": []
+        },
+        "contacts": null,
+        "legal": null,
+        "analytics": [],
+        "languages": [
+          "en"
+        ]
+      }
+    },
+    {
+      "slot": "097",
+      "slug": "santalarch",
+      "name": "Santalarch",
+      "url": "https://santalarch.com/",
+      "domain": "santalarch.com",
+      "screenshot": "097.webp",
+      "added": "2026-12-15",
+      "link_state": "alive",
+      "description_user": "Чёрно-белый, выверенный до мелочей сайт швейцарской архитектурной студии. Нетривиальные анимации и модульная вёрстка.",
+      "description_own": "Сайт швейцарской архитектурной студии Santalarch. Сверху — огромное слово SANTAL, обрезанное краем экрана, под ним — модульная сетка из шести разделов: Philosophy, Works, Services, Process, Company, Contact. Почти всё пространство пустое; тонкие линии сетки и одна фраза о точности задают интонацию.",
+      "description_short": "Чёрно-белый сайт архитектурной студии Santalarch",
+      "categories": [
+        "realty"
+      ],
+      "subcategories": [
+        "architecture"
+      ],
+      "audience": [
+        "architects",
+        "designers"
+      ],
+      "site_type": "portfolio",
+      "styles": [
+        "minimal",
+        "swiss-type"
+      ],
+      "techniques": [
+        "page-transitions",
+        "micro-interactions",
+        "type-animation"
+      ],
+      "palette": {
+        "mode": "light",
+        "colors": [
+          "#F0F0F0",
+          "#0F0F0F",
+          "#CBCBCB",
+          "#2C2C2C",
+          "#4D4D4D",
+          "#A0A0A0"
+        ]
+      },
+      "tech": [
+        {
+          "name": "Nuxt",
+          "evidence": "скрипт /_nuxt/D4mC1obX.js и разметка Nuxt"
+        },
+        {
+          "name": "Google Analytics 4",
+          "evidence": "gtag/js?id=G-TDYW18124Q"
+        }
+      ],
+      "observations": [
+        "Первый экран — гигантское обрезанное SANTAL на светло-сером фоне, разбитое тонкими вертикальными линиями.",
+        "Под ним — горизонтальная навигация из шести модулей: Philosophy, Works, Services, Process, Company, Contact.",
+        "Слева внизу подпись «Bold presence. Quiet execution.», справа — фраза «Architectural studio built on uncompromising precision and intent.»",
+        "Внизу — переключатель invert color и «Scroll to discover»; страница построена на контрасте чёрного, белого и пустоты.",
+        "Модульная сетка продолжается по всей странице; анимации связаны с прокруткой и переключением цвета.",
+        "Собрано на Nuxt; аналитика — Google Analytics 4; сайт швейцарской студии, по данным владельца."
+      ],
+      "notes": "Смотреть, как огромное SANTAL обрезано краем, и модульную навигацию; затем переключить invert color.",
+      "facts": {
+        "https": true,
+        "country": "Швейцария",
+        "author": "Santalarch",
+        "year": null,
+        "mobile": {
+          "viewport_meta": true,
+          "overflow_375": null
+        },
+        "seo": {
+          "title": "Santalarch",
+          "title_len": 10,
+          "description": "Architectural studio built on uncompromising precision and intent.",
+          "description_len": 66,
+          "og": true,
+          "sitemap": null,
+          "robots": null,
+          "structured_data": null
+        },
+        "links": {
+          "checked": 0,
+          "broken": []
+        },
+        "contacts": null,
+        "legal": "Cookie-баннер с выбором Decline / Accept",
+        "analytics": [
+          "Google Analytics 4"
+        ],
+        "languages": [
+          "en"
+        ]
+      }
+    },
+    {
+      "slot": "098",
+      "slug": "remote",
+      "name": "Remote",
+      "url": "https://remote.com/",
+      "domain": "remote.com",
+      "screenshot": "098.webp",
+      "added": "2026-12-15",
+      "link_state": "alive",
+      "description_user": "Кислотный броский сайт платформы для управления персоналом и расчёта заработной платы.",
+      "description_own": "Сайт Remote — платформы для глобального найма, EOR, расчёта зарплат и работы с подрядчиками. Первый экран залит переходом от фиолетового к кислотно-голубому; поверх — огромное округлое слово REMOTE, а ниже — «The financial operating system for the global workforce.» и кнопки Book a demo / Get started.",
+      "description_short": "Кислотный сайт платформы Remote для найма и зарплат",
+      "categories": [
+        "saas"
+      ],
+      "subcategories": [
+        "team-tools"
+      ],
+      "audience": [
+        "hr",
+        "agencies"
+      ],
+      "site_type": "landing",
+      "styles": [
+        "brutalist",
+        "playful"
+      ],
+      "techniques": [
+        "scroll-telling",
+        "type-animation",
+        "micro-interactions"
+      ],
+      "palette": {
+        "mode": "light",
+        "colors": [
+          "#B7F7FE",
+          "#6605A0",
+          "#B46FFE",
+          "#B2B0FE",
+          "#B738FC",
+          "#141B22"
+        ]
+      },
+      "tech": [
+        {
+          "name": "Next.js",
+          "evidence": "скрипты /_next/static/chunks и App Router"
+        },
+        {
+          "name": "React",
+          "evidence": "Next.js App Router и react-рантайм в /_next/static"
+        },
+        {
+          "name": "Turbopack",
+          "evidence": "чанк turbopack-18_5df4vs6w4n.js"
+        }
+      ],
+      "observations": [
+        "Первый экран — градиент от фиолетового к кислотно-голубому; поверх огромное округлое слово REMOTE.",
+        "Сверху — Products, Solutions, Partners, Resources, Pricing; справа глобус, Login и белая кнопка Book a demo.",
+        "Под логотипом — крупный заголовок «The financial operating system for the global workforce.» и подпись про глобальную зарплату, EOR и подрядчиков в 150+ странах.",
+        "Две кнопки — чёрная Book a demo и контурная Get started; ниже логотипы GitLab, Mizuho, Miro, KFC и Heineken.",
+        "Кислотные цвета и круглые формы логотипа задают настроение всего первого экрана.",
+        "Собрано на Next.js с Turbopack; в разметке — длинные секции о продуктах, странах и командах."
+      ],
+      "notes": "Смотреть градиентный первый экран с огромным REMOTE, затем — рассказ о глобальной зарплате и EOR.",
+      "facts": {
+        "https": true,
+        "country": null,
+        "author": "Remote",
+        "year": null,
+        "mobile": {
+          "viewport_meta": true,
+          "overflow_375": null
+        },
+        "seo": {
+          "title": "EOR, Payroll & Compliance Platform - Worldwide | Remote",
+          "title_len": 55,
+          "description": "The intelligent infrastructure for global employment. EOR, global payroll, contractor management, and compliant payments — worldwide, on one system of record.",
+          "description_len": 158,
+          "og": true,
+          "sitemap": null,
+          "robots": null,
+          "structured_data": null
+        },
+        "links": {
+          "checked": 0,
+          "broken": []
+        },
+        "contacts": null,
+        "legal": null,
+        "analytics": [],
+        "languages": [
+          "en"
+        ]
+      }
     }
   ]
 }

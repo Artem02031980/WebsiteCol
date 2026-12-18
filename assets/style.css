@@ -363,6 +363,7 @@ select:focus, .field__input:focus { border-color: var(--accent); }
   margin: 0; font-size: var(--fs-small); color: var(--text-muted);
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
 }
+.card__desc--long { display: none; }
 .card__foot { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 0.2rem; }
 .card__open {
   display: inline-flex; align-items: center; gap: 0.3rem;
@@ -376,11 +377,16 @@ select:focus, .field__input:focus { border-color: var(--accent); }
 .card__state--dead { background: var(--danger-soft); color: var(--danger); }
 .card__state--moved { background: var(--warn-soft); color: var(--warn); }
 
-/* Вид «Список»: изображение занимает не меньше половины карточки */
-.grid--list .card { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
-.grid--list .card__media { border-bottom: 0; border-right: 1px solid var(--border-subtle); }
+/* Вид «Список»: изображение занимает половину карточки, все карточки одной высоты (3:2 у картинки) */
+.grid--list .card { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; aspect-ratio: 3 / 1; }
+.grid--list .card__media { border-bottom: 0; border-right: 1px solid var(--border-subtle); min-height: 0; }
 .grid--list .card__media img { height: 100%; aspect-ratio: auto; }
-.grid--list .card__body { padding: var(--space-2) var(--space-3); }
+.grid--list .card__body { padding: var(--space-2) var(--space-3); min-height: 0; overflow: hidden; grid-template-rows: auto minmax(0, 1fr) auto; }
+.grid--list .card__desc--short { display: none; }
+.grid--list .card__desc--long { display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+@media (min-width: 1100px) {
+  .grid--list .card__desc--long { -webkit-line-clamp: 8; }
+}
 
 /* ===== Теги ===== */
 .tag {
@@ -572,10 +578,10 @@ select:focus, .field__input:focus { border-color: var(--accent); }
 }
 
 @media (max-width: 767px) {
-  /* «Список» на телефоне: скриншот сверху, текст под ним, без выравнивания по высоте */
-  .grid--list .card { grid-template-columns: 1fr; align-items: start; }
+  /* «Список» на телефоне: изображение 3:2 сверху, текст под ним */
+  .grid--list .card { grid-template-columns: 1fr; align-items: start; aspect-ratio: auto; }
   .grid--list .card__media { border-right: 0; border-bottom: 1px solid var(--border-subtle); }
-  .grid--list .card__media img { height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+  .grid--list .card__media img { height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 }
 
 @media (max-width: 700px) {

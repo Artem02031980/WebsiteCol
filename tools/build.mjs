@@ -79,6 +79,12 @@ const shortDescription = (site) => {
   return short || String(site.description_own || '').split('.')[0];
 };
 
+/* Полный текст «Что это» для вида «Список»: своё описание и слова владельца. */
+const fullDescription = (site) => [site.description_own, site.description_user]
+  .map((part) => String(part || '').trim())
+  .filter(Boolean)
+  .join(' ');
+
 function plural(n, forms) {
   const mod10 = n % 10;
   const mod100 = n % 100;
@@ -387,7 +393,8 @@ function card(site) {
         <h3 class="card__title"><a href="${href}">${esc(site.name)}</a></h3>
         ${linkStateBadge(site)}
       </div>
-      <p class="card__desc">${esc(shortDescription(site))}</p>
+      <p class="card__desc card__desc--short">${esc(shortDescription(site))}</p>
+      <p class="card__desc card__desc--long">${esc(fullDescription(site))}</p>
       <div class="card__foot">
         ${swatches(palette.colors)}
         <a class="card__open" href="${esc(site.url)}" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a>

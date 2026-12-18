@@ -37,7 +37,7 @@ pages/                                    страница на каждый с�
 screens/                                  скриншоты: 001.webp, 002.webp, …
 data/sites.json                           все сайты и их параметры — источник правды
 data/taxonomy.json                        справочники категорий, стилей, приёмов, языков
-data/palette.json                         палитры, измеренные из скриншотов (генерируется)
+data/palette.json                         размеры скриншотов (генерируется; цвета не берутся)
 data/SCHEMA.md                            описание всех полей
 assets/style.css                          токены и вёрстка: светлая тема, адаптивность
 assets/fontawesome.css                    локальные иконки Font Awesome
@@ -46,7 +46,8 @@ assets/app.js                             поиск, фильтры, сорти
 assets/logo.svg, assets/favicon.svg       логотип и иконка
 tools/build.mjs                           data/*.json → страницы
 tools/add-site.mjs                        добавить черновик новой записи
-tools/palette.mjs                         извлечь палитры и размеры из screens/
+tools/palette.mjs                         извлечь размеры скриншотов из screens/
+tools/palette-css.mjs                     собрать цвета палитр из CSS сайтов
 tools/validate.mjs                        проверки: данные, разметка, доступность, контраст
 tools/check-widths.mjs                    горизонтальное переполнение на 360–1920 px
 tools/doctor.mjs                          самопроверка окружения и целостности проекта

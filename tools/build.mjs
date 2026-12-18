@@ -189,15 +189,63 @@ function techFilterName(name) {
 
 function paletteFor(site) {
   const image = site.screenshot ? paletteDoc.images[site.screenshot] : null;
-  const colors = (site.palette && site.palette.colors) || (image && image.colors ? image.colors.map((c) => c.hex) : []);
+  const colors = (site.palette && site.palette.colors) || [];
   return {
-    colors: colors.slice(0, 5),
+    colors,
     mode: (site.palette && site.palette.mode) || (image && image.mode) || null,
     hue: (site.palette && site.palette.hue) || (image && image.hue) || null,
     width: image && image.width,
-    height: image && image.height,
-    share: image && image.colors ? image.colors.map((c) => c.share) : []
+    height: image && image.height
   };
+}
+
+/* Понятное русское название цвета для палитры. */
+function colorName(value) {
+  const raw = String(value || '').replace('#', '').trim();
+  if (!/^[0-9a-f]{3,8}$/i.test(raw)) return 'цвет';
+  const hex = raw.length <= 4
+    ? raw.slice(0, 3).split('').map((ch) => ch + ch).join('')
+    : raw.slice(0, 6);
+  const r = parseInt(hex.slice(0, 2), 16) / 255;
+  const g = parseInt(hex.slice(2, 4), 16) / 255;
+  const b = parseInt(hex.slice(4, 6), 16) / 255;
+  const max = Math.max(r, g, b);
+  const min = Math.min(r, g, b);
+  const l = (max + min) / 2;
+  const d = max - min;
+  const s = d === 0 ? 0 : d / (1 - Math.abs(2 * l - 1));
+  if (l > 0.96 && s < 0.35) return 'белый';
+  if (l < 0.08) return 'чёрный';
+  let h = 0;
+  if (d !== 0) {
+    if (max === r) h = 60 * (((g - b) / d) % 6);
+    else if (max === g) h = 60 * ((b - r) / d + 2);
+    else h = 60 * ((r - g) / d + 4);
+    if (h < 0) h += 360;
+  }
+  if (h >= 15 && h < 65 && l >= 0.6 && l < 0.92 && s < 0.45) return 'бежевый';
+  if (s < 0.18) {
+    if (l < 0.25) return 'тёмно-серый';
+    if (l < 0.7) return 'серый';
+    if (l < 0.9) return 'светло-серый';
+    return 'почти белый';
+  }
+  if (h >= 40 && h < 70 && l < 0.35) return 'тёмно-оливковый';
+  let base = 'красный';
+  if (h < 15) base = 'красный';
+  else if (h < 42) base = 'оранжевый';
+  else if (h < 55) base = 'жёлтый';
+  else if (h < 75) base = 'салатовый';
+  else if (h < 160) base = 'зелёный';
+  else if (h < 182) base = 'бирюзовый';
+  else if (h < 202) base = 'голубой';
+  else if (h < 250) base = 'синий';
+  else if (h < 292) base = 'фиолетовый';
+  else if (h < 330) base = 'пурпурный';
+  else base = 'розовый';
+  if (l < 0.36) return 'тёмно-' + base;
+  if (l > 0.93) return 'светло-' + base;
+  return base;
 }
 
 function swatches(colors, size) {
@@ -790,17 +838,17 @@ function renderSite(site) {
 
   const langs = titles(LANGS, facts.languages || []);
 
-  const paletteRows = palette.colors.map((hex, i) => {
-    const share = palette.share[i];
+  const paletteRows = palette.colors.map((hex) => {
+    const value = String(hex).toUpperCase();
     return `<li class="palette-row">
-          <span class="swatch" style="background:${esc(hex)}" aria-hidden="true"></span>
-          <code>${esc(hex)}</code>${share != null ? ` — ${Math.round(share * 100)}% кадра` : ''}
+          <span class="swatch" style="background:${esc(value)}" aria-hidden="true"></span>
+          <code>${esc(value)}</code> — ${esc(colorName(value))}
         </li>`;
   }).join('\n        ');
 
   const paletteBlock = palette.colors.length
     ? `<div class="swatches swatches--big" aria-hidden="true">${palette.colors.map((hex) => `<span class="swatch" style="background:${esc(hex)}"></span>`).join('')}</div>
-       <p class="palette-actions"><button class="btn btn--ghost btn--small" type="button" data-copy-palette="${esc(palette.colors.join(', '))}">Скопировать палитру</button></p>
+       <p class="palette-actions"><button class="btn btn--ghost btn--small" type="button" data-copy-palette="${esc(palette.colors.map((hex) => String(hex).toUpperCase()).join(', '))}">Скопировать палитру</button></p>
        <ul class="palette-list">
         ${paletteRows}
        </ul>

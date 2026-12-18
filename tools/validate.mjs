@@ -60,7 +60,6 @@ for (const rel of REQUIRED) {
 
 const taxonomy = readJsonFile('data/taxonomy.json') || {};
 const sitesDoc = readJsonFile('data/sites.json') || { sites: [] };
-const paletteDoc = readJsonFile('data/palette.json') || { images: {} };
 const sites = sitesDoc.sites || [];
 
 /* ---------- 2. Таксономия ---------- */
@@ -183,15 +182,6 @@ for (const site of sites) {
   if (!colors.length) warn(where, `${tag}: палитра не заполнена`);
   for (const hex of colors) {
     if (!/^#[0-9A-Fa-f]{6}$/.test(hex)) error(where, `${tag}: цвет «${hex}» не в формате #RRGGBB`);
-  }
-
-  const measuredPalette = site.screenshot && paletteDoc.images ? paletteDoc.images[site.screenshot] : null;
-  if (measuredPalette && !measuredPalette.error && colors.length) {
-    const measured = new Set((measuredPalette.colors || []).map((c) => c.hex.toUpperCase()));
-    const overlap = colors.filter((hex) => measured.has(hex.toUpperCase()));
-    if (!overlap.length) {
-      warn(where, `${tag}: ни один цвет палитры не совпал с измеренными из скриншота (${[...measured].slice(0, 3).join(', ')})`);
-    }
   }
 
   for (const item of site.tech || []) {
